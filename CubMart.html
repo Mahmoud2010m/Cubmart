@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CubMart - Premium Online Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="CubMart.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">CubMart</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact us</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Categories
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#fashion">👗 Fashion</a></li>
+                <li><a class="dropdown-item" href="#electronics">🔊 Electronics</a></li>
+                <li><a class="dropdown-item" href="#shoes">👟 Shoes</a></li>
+                <li><a class="dropdown-item" href="#accessories">👜 Accessories</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#fruits">🍎 Fruits</a></li>
+                <li><a class="dropdown-item" href="#vegetables">🥦 Vegetables</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3">
+            <button id="darkModeToggle" class="btn btn-outline-secondary btn-sm rounded-pill d-flex align-items-center gap-2">
+                <span id="darkModeIcon">🌙</span>
+                <span id="darkModeText">Dark Mode</span>
+            </button>
+            <li class="nav-item">
+            <a id="logoutBtn" href="Login.html" class="btn btn-danger btn-sm d-flex align-items-center gap-1">
+                <span>🚪</span> Logout
+            </a>
+        </li>
+            <div class="position-relative">
+                <a href="Checkout.html" class="btn btn-primary btn-sm rounded-pill px-3">
+                    🛒 Cart <span id="cartBadge" class="badge bg-light text-dark ms-1">0</span>
+                </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero spotlight-container" id="heroSpotlight">
+        <div class="spotlight-layer"></div>
+        <div class="container relative-content">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-6">
+                    <span class="hero-badge">✨ New season • Fresh picks</span>
+                    <h1 class="hero-title display-5 mt-3">CubMart brings style, speed, and smart shopping together in one beautiful experience. 🛍️</h1>
+                    <p class="hero-text mt-4 text-muted">Discover modern essentials, handpicked favorites, and everyday upgrades with premium presentation and effortless browsing.</p>
+                    <div class="mt-4 d-flex flex-wrap gap-3">
+                        <a href="#products" class="btn btn-primary btn-lg">Shop now</a>
+                        <a href="#why-shop" class="btn btn-outline-secondary btn-lg">Why choose us</a>
+                    </div>
+                    <div class="hero-stats mt-4 d-flex flex-wrap gap-4">
+                        <div>
+                            <strong>4.9/5</strong>
+                            <div class="text-muted small">Loved by shoppers</div>
+                        </div>
+                        <div>
+                            <strong>24h</strong>
+                            <div class="text-muted small">Express delivery</div>
+                        </div>
+                        <div>
+                            <strong>1000+</strong>
+                            <div class="text-muted small">Curated products</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+    <div class="hero-visual overflow-hidden rounded-4 shadow-sm p-3">
+        <img id="heroImage" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80" alt="Stylish shopping experience" class="img-fluid rounded-4" style="transition: opacity 0.5s ease-in-out;">
+    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="categories" class="py-5 bg-light reveal">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <p class="section-tag">🗂️ Browse</p>
+                    <h2 class="h3 mb-0">Shop by category</h2>
+                </div>
+                <a href="#products" class="text-decoration-none fw-semibold text-primary">See all products</a>
+            </div>
+            <div class="row g-3 row-cols-2 row-cols-md-3 row-cols-lg-6">
+                <div class="col">
+                    <a href="#fashion" class="text-decoration-none">
+                        <div class="card p-3 text-center h-100">
+                            <div class="fs-1">👗</div>
+                            <div class="mt-2 fw-semibold text-dark">Fashion</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#electronics" class="text-decoration-none">
+                        <div class="card p-3 text-center h-100">
+                            <div class="fs-1">🔊</div>
+                            <div class="mt-2 fw-semibold text-dark">Electronics</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#shoes" class="text-decoration-none">
+                        <div class="card p-3 text-center h-100">
+                            <div class="fs-1">👟</div>
+                            <div class="mt-2 fw-semibold text-dark">Shoes</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#accessories" class="text-decoration-none">
+                        <div class="card p-3 text-center h-100">
+                            <div class="fs-1">👜</div>
+                            <div class="mt-2 fw-semibold text-dark">Accessories</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#fruits" class="text-decoration-none">
+                        <div class="card p-3 text-center h-100">
+                            <div class="fs-1">🍎</div>
+                            <div class="mt-2 fw-semibold text-dark">Fruits</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="#vegetables" class="text-decoration-none">
+                        <div class="card p-3 text-center h-100">
+                            <div class="fs-1">🥦</div>
+                            <div class="mt-2 fw-semibold text-dark">Vegetables</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="products">
+
+        <section id="fashion" class="py-5 reveal">
+            <div class="container">
+                <div class="mb-4">
+                    <p class="section-tag">✨ Fashion products</p>
+                    <h2 class="h3 mb-0">Popular picks for every style 🌟</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Blue Skirt">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Bestseller</span>
+                                    <h5 class="card-title mt-3">Blue Skirt</h5>
+                                    <p class="card-text text-muted small">A versatile piece that pairs beautifully with casual and dressy tops.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$89</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fashion-1" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Green Shirt">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">New arrival</span>
+                                    <h5 class="card-title mt-3">Green Shirt</h5>
+                                    <p class="card-text text-muted small">A fresh take on a classic staple for a modern tailored look.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$149</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fashion-2" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Classic Trenchcoat">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Winter Essential</span>
+                                    <h5 class="card-title mt-3">Classic Trenchcoat</h5>
+                                    <p class="card-text text-muted small">Timeless fashion elegance, windproof structure, and plush inner lining.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$199</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fashion-3" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Denim Jacket">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Streetwear</span>
+                                    <h5 class="card-title mt-3">Denim Jacket</h5>
+                                    <p class="card-text text-muted small">Classic vintage blue denim jacket that completes any casual ensemble.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$120</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fashion-4" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Summer Dress">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Summer Vibe</span>
+                                    <h5 class="card-title mt-3">Summer Dress</h5>
+                                    <p class="card-text text-muted small">Lightweight, breathable floral design perfect for sunny outdoor outings.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$95</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fashion-5" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="electronics" class="py-5 bg-light reveal">
+            <div class="container">
+                <div class="mb-4">
+                    <p class="section-tag">🔊 Tech & Devices</p>
+                    <h2 class="h3 mb-0">Cutting edge electronics</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Wireless Headphones"> 
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Trending</span>
+                                    <h5 class="card-title mt-3">Wireless Headphones</h5>
+                                    <p class="card-text text-muted small">Immerse yourself in rich sound with noise-canceling technology.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$120</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-electronics-1" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Pulse Smartwatch">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Smart pick</span>
+                                    <h5 class="card-title mt-3">Pulse Smartwatch</h5>
+                                    <p class="card-text text-muted small">Track your day in style with premium wellness and tracking features.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$199</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-electronics-2" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Bluetooth Speaker">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Audio Power</span>
+                                    <h5 class="card-title mt-3">Bluetooth Speaker</h5>
+                                    <p class="card-text text-muted small">Deep bass response, 360-degree acoustics, and long battery life.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$85</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-electronics-3" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Wireless Earbuds">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Compact</span>
+                                    <h5 class="card-title mt-3">Wireless Earbuds</h5>
+                                    <p class="card-text text-muted small">Ultra-lightweight fit, touch-sensitive controls, and crisp clear audio.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$110</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-electronics-4" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Ergonomic Mouse">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Productivity</span>
+                                    <h5 class="card-title mt-3">Ergonomic Mouse</h5>
+                                    <p class="card-text text-muted small">Precision optical sensor designed for comfortable daily workstation use.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$45</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-electronics-5" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shoes" class="py-5 reveal">
+            <div class="container">
+                <div class="mb-4">
+                    <p class="section-tag">👟 Step in Style</p>
+                    <h2 class="h3 mb-0">Premium Footwear Lineup</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Leather Shoes">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Editor’s choice</span>
+                                    <h5 class="card-title mt-3">Leather Shoes</h5>
+                                    <p class="card-text text-muted small">Classic craftsmanship meets modern comfort for all-day wear.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$79</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-shoes-1" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Sneakers">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Limited</span>
+                                    <h5 class="card-title mt-3">Sneakers</h5> 
+                                    <p class="card-text text-muted small">A versatile pair that blends sporty style with everyday comfort.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$249</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-shoes-2" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Color Pop Runner">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">🛒 Hot deal</span>
+                                    <h5 class="card-title mt-3">Color Pop Runner</h5>
+                                    <p class="card-text text-muted small">Bright, light, and made for confident active movement.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$95</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-shoes-3" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="High Top Boots">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Rugged</span>
+                                    <h5 class="card-title mt-3">High Top Boots</h5>
+                                    <p class="card-text text-muted small">Durable leather construction with heavy-duty grip sole for adventure.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$165</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-shoes-4" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Air Cushion Kicks">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Comfort</span>
+                                    <h5 class="card-title mt-3">Air Cushion Kicks</h5>
+                                    <p class="card-text text-muted small">Engineered with responsive foam technology for soft strides.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$130</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-shoes-5" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="accessories" class="py-5 bg-light reveal">
+            <div class="container">
+                <div class="mb-4">
+                    <p class="section-tag">👜 Premium Accents</p>
+                    <h2 class="h3 mb-0">The Perfect Accessories</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Velvet Bloom Perfume">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">🌸 Fresh vibe</span>
+                                    <h5 class="card-title mt-3">Velvet Bloom</h5>
+                                    <p class="card-text text-muted small">A soft floral fragrance that feels elegant, light, and uplifting.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$64</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-accessories-1" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Luna Glasses">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">✨ Premium</span>
+                                    <h5 class="card-title mt-3">Luna Glasses</h5>
+                                    <p class="card-text text-muted small">A chic stylish frame that adds instant polish to any outfit.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$110</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-accessories-2" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Leather Tote Bag">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Spacious</span>
+                                    <h5 class="card-title mt-3">Leather Tote Bag</h5>
+                                    <p class="card-text text-muted small">Handcrafted full-grain leather handbag with dedicated compartment slots.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$180</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-accessories-3" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Slim Leather Wallet">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">RFID Block</span>
+                                    <h5 class="card-title mt-3">Slim Leather Wallet</h5>
+                                    <p class="card-text text-muted small">Minimalist bi-fold profile crafted with genuine RFID protection leather.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$50</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-accessories-4" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Gold Accent Watch">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Luxury</span>
+                                    <h5 class="card-title mt-3">Gold Accent Watch</h5>
+                                    <p class="card-text text-muted small">Minimalist quartz timepiece with a stainless steel gold mesh strap.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$210</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-accessories-5" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fruits" class="py-5 reveal">
+            <div class="container">
+                <div class="mb-4">
+                    <p class="section-tag">🍎 Organic & Sweet</p>
+                    <h2 class="h3 mb-0">Fresh Fruits Selection</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Organic Strawberries">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Handpicked</span>
+                                    <h5 class="card-title mt-3">Organic Strawberries</h5>
+                                    <p class="card-text text-muted small">Sweet, juicy, and packed with vitamins straight from the farm.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$4.99</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fruits-1" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Ripe Pineapple">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Tropical</span>
+                                    <h5 class="card-title mt-3">Ripe Pineapple</h5>
+                                    <p class="card-text text-muted small">Perfectly ripened golden pineapples with absolute premium sweetness.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$3.50</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fruits-2" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Crisp Red Apples">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Crisp & Fresh</span>
+                                    <h5 class="card-title mt-3">Crisp Red Apples</h5>
+                                    <p class="card-text text-muted small">Sweet crunchy orchard apples full of natural antioxidant goodness.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$2.99</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fruits-3" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Fresh Bananas">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Energy Boost</span>
+                                    <h5 class="card-title mt-3">Fresh Bananas</h5>
+                                    <p class="card-text text-muted small">Potassium-rich ripe yellow bananas ideal for breakfasts and smoothies.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$1.80</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fruits-4" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiO7u9Mw-woboZrLB7PF1muZoiKRZrgvmI_xj87NBWrA&s=10" class="card-img-top" alt="Juicy Oranges">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Vitamin C</span>
+                                    <h5 class="card-title mt-3">Juicy Oranges</h5>
+                                    <p class="card-text text-muted small">Bright citrus burst loaded with natural flavor and high immunity support.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$3.20</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-fruits-5" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vegetables" class="py-5 bg-light reveal">
+            <div class="container">
+                <div class="mb-4">
+                    <p class="section-tag">🥦 Crisp & Healthy</p>
+                    <h2 class="h3 mb-0">Garden Vegetables Selection</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Fresh Broccoli">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Nutrient Rich</span>
+                                    <h5 class="card-title mt-3">Fresh Broccoli</h5>
+                                    <p class="card-text text-muted small">Vibrant green crisp crowns full of health benefits and fiber.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$2.49</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-vegetables-1" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Vine Tomatoes">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Farm Picked</span>
+                                    <h5 class="card-title mt-3">Vine Tomatoes</h5>
+                                    <p class="card-text text-muted small">Juicy, flavorful red tomatoes grown in optimal sunshine environments.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$1.99</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-vegetables-2" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPtmHDVLdJzcoTUfdCQlhU6vDk0sA5tCDlA7ujGPMAwA&s" class="card-img-top" alt="Organic Carrots">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Beta Carotene</span>
+                                    <h5 class="card-title mt-3">Organic Carrots</h5>
+                                    <p class="card-text text-muted small">Crunchy farm-fresh orange carrots ideal for snacking and salads.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$1.75</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-vegetables-3" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Baby Spinach">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Superfood</span>
+                                    <h5 class="card-title mt-3">Baby Spinach</h5>
+                                    <p class="card-text text-muted small">Tender washed baby spinach leaves packed with iron and nutrients.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$2.20</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-vegetables-4" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 product-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTyh_aDTPozL5pw6Kg97aaLMfox6mHD0ALn04-woxtdA&s=10" class="card-img-top" alt="Bell Peppers">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="product-badge">Colorful</span>
+                                    <h5 class="card-title mt-3">Bell Peppers</h5>
+                                    <p class="card-text text-muted small">Trio pack of sweet red, yellow, and green crisp bell peppers.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-3 gap-2">
+                                    <span class="fw-bold text-primary fs-5">$3.10</span>
+                                    <div class="d-flex gap-2">
+                                        <a href="#details-vegetables-5" class="btn btn-outline-primary btn-sm view-details-btn">Details</a>
+                                        <button class="btn btn-primary btn-sm add-to-cart-btn">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <section id="why-shop" class="py-5 premium-section reveal">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-uppercase text-primary fw-semibold mb-2">💡 Why shop with us</p>
+                <h2 class="h3">Experience convenience, quality, and care. 💖</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 premium-card border-0 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="premium-icon">🚚</div>
+                            <h5 class="card-title mt-3">Fast, reliable delivery</h5>
+                            <p class="card-text text-muted">Get your order quickly with dependable shipping and live order tracking.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 premium-card border-0 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="premium-icon">💬</div>
+                            <h5 class="card-title mt-3">Premium customer support</h5>
+                            <p class="card-text text-muted">Enjoy friendly help, easy returns, and a smooth shopping experience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 premium-card border-0 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="premium-icon">⭐</div>
+                            <h5 class="card-title mt-3">Curated quality selection</h5>
+                            <p class="card-text text-muted">Discover top-rated essentials chosen for style, durability, and value.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="product-modals-container">
+        
+        <div id="details-fashion-1" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Blue Skirt"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fashion</span>
+                            <h3 class="mt-2">Blue Skirt</h3>
+                            <h4 class="text-primary fw-bold">$89</h4>
+                            <p class="text-muted mt-3">A versatile piece that pairs beautifully with casual and dressy tops. Made with high quality fabric designed for long-lasting daily wear.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fashion-2" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Green Shirt"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fashion</span>
+                            <h3 class="mt-2">Green Shirt</h3>
+                            <h4 class="text-primary fw-bold">$149</h4>
+                            <p class="text-muted mt-3">A fresh take on a classic staple for a modern tailored look. Features breathable cotton and fine stitched seams.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fashion-3" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Classic Trenchcoat"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fashion</span>
+                            <h3 class="mt-2">Classic Trenchcoat</h3>
+                            <h4 class="text-primary fw-bold">$199</h4>
+                            <p class="text-muted mt-3">Timeless fashion elegance, windproof structure, and plush inner lining for autumn and winter statement outfits.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fashion-4" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Denim Jacket"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fashion</span>
+                            <h3 class="mt-2">Denim Jacket</h3>
+                            <h4 class="text-primary fw-bold">$120</h4>
+                            <p class="text-muted mt-3">Classic vintage blue denim jacket that completes any casual ensemble. Sturdy buttons and comfortable fit.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fashion-5" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Summer Dress"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fashion</span>
+                            <h3 class="mt-2">Summer Dress</h3>
+                            <h4 class="text-primary fw-bold">$95</h4>
+                            <p class="text-muted mt-3">Lightweight, breathable floral design perfect for sunny outdoor outings and weekend brunches.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-electronics-1" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Wireless Headphones"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Electronics</span>
+                            <h3 class="mt-2">Wireless Headphones</h3>
+                            <h4 class="text-primary fw-bold">$120</h4>
+                            <p class="text-muted mt-3">Immerse yourself in rich sound with noise-canceling technology, soft ear cups, and 30-hour battery life.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-electronics-2" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Pulse Smartwatch"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Electronics</span>
+                            <h3 class="mt-2">Pulse Smartwatch</h3>
+                            <h4 class="text-primary fw-bold">$199</h4>
+                            <p class="text-muted mt-3">Track your day in style with premium wellness features, heart rate monitoring, and seamless phone notifications.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-electronics-3" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Bluetooth Speaker"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Electronics</span>
+                            <h3 class="mt-2">Bluetooth Speaker</h3>
+                            <h4 class="text-primary fw-bold">$85</h4>
+                            <p class="text-muted mt-3">Deep bass response, 360-degree acoustics, waterproof rating, and fast pairing with smart devices.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-electronics-4" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Wireless Earbuds"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Electronics</span>
+                            <h3 class="mt-2">Wireless Earbuds</h3>
+                            <h4 class="text-primary fw-bold">$110</h4>
+                            <p class="text-muted mt-3">Ultra-lightweight fit, touch-sensitive controls, studio sound driver, and pocket wireless charging case.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-electronics-5" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Ergonomic Mouse"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Electronics</span>
+                            <h3 class="mt-2">Ergonomic Mouse</h3>
+                            <h4 class="text-primary fw-bold">$45</h4>
+                            <p class="text-muted mt-3">Precision optical sensor designed for comfortable daily workstation use and reduced wrist strain.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-shoes-1" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Leather Shoes"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Shoes</span>
+                            <h3 class="mt-2">Leather Shoes</h3>
+                            <h4 class="text-primary fw-bold">$79</h4>
+                            <p class="text-muted mt-3">Classic craftsmanship meets modern comfort for all-day formal and business-casual wear.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-shoes-2" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Sneakers"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Shoes</span>
+                            <h3 class="mt-2">Sneakers</h3>
+                            <h4 class="text-primary fw-bold">$249</h4>
+                            <p class="text-muted mt-3">A versatile pair that blends sporty aesthetic with supreme cushion support for long walks.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-shoes-3" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Color Pop Runner"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Shoes</span>
+                            <h3 class="mt-2">Color Pop Runner</h3>
+                            <h4 class="text-primary fw-bold">$95</h4>
+                            <p class="text-muted mt-3">Bright, light, and made for confident active movement with durable rubber outer tread.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-shoes-4" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="High Top Boots"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Shoes</span>
+                            <h3 class="mt-2">High Top Boots</h3>
+                            <h4 class="text-primary fw-bold">$165</h4>
+                            <p class="text-muted mt-3">Durable leather construction with heavy-duty grip sole for outdoor terrain and urban style.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-shoes-5" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Air Cushion Kicks"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Shoes</span>
+                            <h3 class="mt-2">Air Cushion Kicks</h3>
+                            <h4 class="text-primary fw-bold">$130</h4>
+                            <p class="text-muted mt-3">Engineered with responsive foam technology for soft strides and ultimate everyday agility.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-accessories-1" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Velvet Bloom Perfume"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Accessories</span>
+                            <h3 class="mt-2">Velvet Bloom</h3>
+                            <h4 class="text-primary fw-bold">$64</h4>
+                            <p class="text-muted mt-3">A soft floral fragrance that feels elegant, light, and uplifting throughout the day.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-accessories-2" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Luna Glasses"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Accessories</span>
+                            <h3 class="mt-2">Luna Glasses</h3>
+                            <h4 class="text-primary fw-bold">$110</h4>
+                            <p class="text-muted mt-3">A chic stylish frame with UV protection that adds instant polish to any outfit.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-accessories-3" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Leather Tote Bag"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Accessories</span>
+                            <h3 class="mt-2">Leather Tote Bag</h3>
+                            <h4 class="text-primary fw-bold">$180</h4>
+                            <p class="text-muted mt-3">Handcrafted full-grain leather handbag with dedicated compartment slots for tech and essentials.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-accessories-4" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Slim Leather Wallet"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Accessories</span>
+                            <h3 class="mt-2">Slim Leather Wallet</h3>
+                            <h4 class="text-primary fw-bold">$50</h4>
+                            <p class="text-muted mt-3">Minimalist bi-fold profile crafted with genuine RFID protection leather for sleek utility.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-accessories-5" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Gold Accent Watch"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Accessories</span>
+                            <h3 class="mt-2">Gold Accent Watch</h3>
+                            <h4 class="text-primary fw-bold">$210</h4>
+                            <p class="text-muted mt-3">Minimalist quartz timepiece with a stainless steel gold mesh strap and scratch-resistant face.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fruits-1" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Organic Strawberries"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fruits</span>
+                            <h3 class="mt-2">Organic Strawberries</h3>
+                            <h4 class="text-primary fw-bold">$4.99</h4>
+                            <p class="text-muted mt-3">Sweet, juicy, and packed with antioxidants straight from local sustainable organic farms.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fruits-2" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Ripe Pineapple"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fruits</span>
+                            <h3 class="mt-2">Ripe Pineapple</h3>
+                            <h4 class="text-primary fw-bold">$3.50</h4>
+                            <p class="text-muted mt-3">Perfectly ripened golden pineapples with absolute premium sweetness and tropical aroma.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fruits-3" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Crisp Red Apples"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fruits</span>
+                            <h3 class="mt-2">Crisp Red Apples</h3>
+                            <h4 class="text-primary fw-bold">$2.99</h4>
+                            <p class="text-muted mt-3">Sweet crunchy orchard apples full of natural antioxidant goodness and fresh flavor.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fruits-4" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Fresh Bananas"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fruits</span>
+                            <h3 class="mt-2">Fresh Bananas</h3>
+                            <h4 class="text-primary fw-bold">$1.80</h4>
+                            <p class="text-muted mt-3">Potassium-rich ripe yellow bananas ideal for healthy breakfasts, snacks, and smoothies.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-fruits-5" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1557800636-894a6b716c2d?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Juicy Oranges"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Fruits</span>
+                            <h3 class="mt-2">Juicy Oranges</h3>
+                            <h4 class="text-primary fw-bold">$3.20</h4>
+                            <p class="text-muted mt-3">Bright citrus burst loaded with natural juice, high vitamin C, and fresh taste.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-vegetables-1" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Fresh Broccoli"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Vegetables</span>
+                            <h3 class="mt-2">Fresh Broccoli</h3>
+                            <h4 class="text-primary fw-bold">$2.49</h4>
+                            <p class="text-muted mt-3">Vibrant green crisp crowns full of health benefits, vitamins, and dietary fiber.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-vegetables-2" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Vine Tomatoes"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Vegetables</span>
+                            <h3 class="mt-2">Vine Tomatoes</h3>
+                            <h4 class="text-primary fw-bold">$1.99</h4>
+                            <p class="text-muted mt-3">Juicy, flavorful red tomatoes grown in optimal sunshine environments for salads and cooking.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-vegetables-3" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1447175008436-08417189295a?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Organic Carrots"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Vegetables</span>
+                            <h3 class="mt-2">Organic Carrots</h3>
+                            <h4 class="text-primary fw-bold">$1.75</h4>
+                            <p class="text-muted mt-3">Crunchy farm-fresh orange carrots ideal for healthy snacking, soups, and crisp salads.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-vegetables-4" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Baby Spinach"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Vegetables</span>
+                            <h3 class="mt-2">Baby Spinach</h3>
+                            <h4 class="text-primary fw-bold">$2.20</h4>
+                            <p class="text-muted mt-3">Tender pre-washed baby spinach leaves packed with essential iron and fresh nutrients.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="details-vegetables-5" class="product-modal">
+            <div class="product-modal-content">
+                <a href="#products" class="modal-close-btn">&times;</a>
+                <div class="row g-0">
+                    <div class="col-md-6"><img src="https://images.unsplash.com/photo-1587049352847-81a56d773cae?auto=format&fit=crop&w=600&q=80" class="img-fluid h-100 w-100 object-fit-cover" alt="Bell Peppers"></div>
+                    <div class="col-md-6 p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="product-badge">Vegetables</span>
+                            <h3 class="mt-2">Bell Peppers</h3>
+                            <h4 class="text-primary fw-bold">$3.10</h4>
+                            <p class="text-muted mt-3">Trio pack of sweet red, yellow, and green crisp bell peppers perfect for stir-fry or grilling.</p>
+                        </div>
+                        <button class="btn btn-primary w-100 mt-3 add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <section id="contact" class="py-5 bg-body-tertiary">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm border-0 p-4 rounded-4">
+          <h3 class="fw-bold mb-3 text-center">Contact Us</h3>
+          <p class="text-muted text-center mb-4 small">Have a question or feedback? Send us a message!</p>
+          
+          <div id="contactAlert" class="alert alert-success d-none mb-3" role="alert">
+            Thank you for reaching out! Your message has been sent successfully.
+          </div>
+
+          <form id="contactForm">
+            <div class="mb-3">
+              <label for="contactName" class="form-label fw-semibold small">Full Name</label>
+              <input type="text" class="form-control" id="contactName" placeholder="John Doe" required>
+            </div>
+            <div class="mb-3">
+              <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+              <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="contactSubject" class="form-label fw-semibold small">Subject</label>
+              <input type="text" class="form-control" id="contactSubject" placeholder="Order inquiry, feedback..." required>
+            </div>
+            <div class="mb-3">
+              <label for="contactMessage" class="form-label fw-semibold small">Message</label>
+              <textarea class="form-control" id="contactMessage" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" id="contactSubmitBtn" class="btn btn-primary w-100 rounded-3">
+              Send Message
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+    </section>
+
+    <footer id="contact" class="footer py-5 bg-white border-top">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-primary brand-footer">CubMart</h5>
+                    <p class="text-muted small mt-2">Elevating your online shopping experience with quality, ease, and modern design.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold footer-heading">Explore</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li><a href="#fashion" class="text-decoration-none text-secondary">Fashion</a></li>
+                        <li><a href="#electronics" class="text-decoration-none text-secondary">Electronics</a></li>
+                        <li><a href="#shoes" class="text-decoration-none text-secondary">Shoes</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold footer-heading">Company</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li><a href="#why-shop" class="text-decoration-none text-secondary">About Us</a></li>
+                        <li><a href="#contact" class="text-decoration-none text-secondary">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="fw-bold footer-heading">Stay Connected</h6>
+                    <p class="text-muted small mt-2">Join our newsletter for exclusive discounts.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control form-control-sm" placeholder="Enter your email">
+                        <button class="btn btn-primary btn-sm">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top mt-4 pt-3 text-center text-muted small">
+                &copy; 2026 CubMart. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="CubMart.js"></script>
+</body>
+</html>

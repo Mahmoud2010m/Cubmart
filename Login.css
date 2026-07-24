@@ -1,0 +1,85 @@
+/* Container wrap centering page content over main site gradients */
+.login-wrapper {
+    min-height: calc(100vh - 72px); /* Offsets the header nav cleanly */
+    padding: 3rem 0;
+}
+
+/* Authentic CubMart Card Treatment */
+.auth-card {
+    background: var(--surface) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 1.5rem !important;
+    box-shadow: var(--card-shadow) !important;
+    transition: background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Styled Floating Inputs */
+.form-control {
+    background-color: var(--surface) !important;
+    border: 1.5px solid var(--border-color) !important;
+    color: var(--text) !important;
+    border-radius: 0.75rem !important;
+    transition: all 0.25s ease-in-out;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 4px rgba(91, 69, 255, 0.15) !important;
+    border-color: var(--primary) !important;
+}
+
+/* Adjustments for labels in dark mode */
+body.dark-mode .form-floating > label {
+    color: #94a3b8 !important;
+}
+
+/* Custom design for professional switches/pills */
+#authTabs {
+    border: 1px solid var(--border-color);
+}
+
+#authTabs .nav-link {
+    color: var(--text);
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+#authTabs .nav-link.active {
+    background-color: var(--primary) !important;
+    color: #ffffff !important;
+}
+
+/* Password eye-toggle customization */
+.toggle-pass-btn {
+    border: 1.5px solid var(--border-color) !important;
+    border-left: none !important;
+    border-top-right-radius: 0.75rem !important;
+    border-bottom-right-radius: 0.75rem !important;
+    background-color: var(--surface) !important;
+    color: var(--text);
+    transition: all 0.25s ease-in-out;
+    z-index: 10;
+}
+
+.toggle-pass-btn:hover {
+    color: var(--primary);
+    background-color: var(--light-bg) !important;
+}
+
+/* Action button with smooth interactive scale */
+.btn-login {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    border-radius: 0.75rem !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-login:hover {
+    background-color: var(--primary-dark) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(91, 69, 255, 0.4);
+}
+
+/* Dark mode specific style adjustments */
+body.dark-mode .bg-light {
+    background-color: #1e293b !important; /* Deep Slate toggle track */
+}
